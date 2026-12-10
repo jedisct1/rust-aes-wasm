@@ -8,6 +8,13 @@ repository = "https://github.com/jedisct1/rust-aes-wasm"
 authors = ["Frank Denis <github@pureftpd.org>"]
 description = "AES and AEGIS encryption for WebAssembly/WASI: AEAD, AES-GCM, AES-OCB, AES-CTR, AES-CBC, and CMAC"
 keywords = ["aes-gcm", "aead", "encryption", "wasm", "wasi"]
+include = [
+    "/src/**/*.rs",
+    "/build.rs",
+    "/wasm-libs/libaes.a",
+    "/README.md",
+    "/LICENSE",
+]
 
 [dev-dependencies]
 benchmark-simple = "0.1.11"
