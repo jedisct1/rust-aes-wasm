@@ -18,7 +18,7 @@ include = [
 
 [dev-dependencies]
 benchmark-simple = "0.1.11"
-aegis = "0.9.19"
+aegis = "0.9.22"
 aes-gcm = "0.10.3"
 cmac = "0.7.2"
 ctr = "0.9.2"
